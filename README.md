@@ -130,16 +130,21 @@ MATLAB'in makine öğrenimi ve derin öğrenme işlevleriyle veri analizi ve tah
 ## 📊 GitHub İstatistikleri
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mstfklkn&theme=dark&show_icons=true&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub istatistikleri" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mstfklkn&theme=dark&hide_border=false&layout=compact" alt="En çok kullanılan diller" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mstfklkn&theme=github_dark" alt="Katkı grafiği ve profil özeti" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mstfklkn&theme=github_dark" alt="GitHub istatistikleri" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mstfklkn&theme=github_dark" alt="En çok commit yapılan diller" width="49%" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Mstfklkn&theme=dark&hide_border=false" alt="GitHub seri istatistikleri" />
 </p>
 
+### 🟩 Katkı Takvimi
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mstfklkn&theme=github-compact&hide_border=false" alt="Katkı grafiği" width="100%" />
+  <img src="https://ghchart.rshah.org/2ea44f/Mstfklkn" alt="GitHub katkı takvimi" width="100%" />
 </p>
 
 ### ✍️ Rastgele Geliştirici Sözü
